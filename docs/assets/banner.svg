@@ -1,10 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d"><title id="t">TumorClassifier RAW vs DIP</title><desc id="d">A single abstract synthetic brain-shaped volume illuminated on one side by teal and gold light, evoking research into image preprocessing and contrast.</desc>
-<defs><radialGradient id="bg" cx="76%" cy="50%" r="77%"><stop stop-color="#354c4c"/><stop offset=".63" stop-color="#162b35"/><stop offset="1" stop-color="#0a1624"/></radialGradient><linearGradient id="brain" x1="0" y1="0" x2="1" y2=".2"><stop stop-color="#4f6772"/><stop offset=".4" stop-color="#8ca2a7"/><stop offset=".51" stop-color="#d1dbb9"/><stop offset=".67" stop-color="#aff4c3"/><stop offset=".86" stop-color="#69c1b0"/><stop offset="1" stop-color="#24535e"/></linearGradient><linearGradient id="groove"><stop stop-color="#243b49"/><stop offset=".48" stop-color="#5c7178"/><stop offset=".53" stop-color="#3f7b73"/><stop offset="1" stop-color="#103f48"/></linearGradient><radialGradient id="halo"><stop stop-color="#a6efbb" stop-opacity=".29"/><stop offset="1" stop-color="#a6efbb" stop-opacity="0"/></radialGradient><clipPath id="r"><rect width="1200" height="320" rx="20"/></clipPath></defs>
-<g clip-path="url(#r)"><rect width="1200" height="320" fill="url(#bg)"/><ellipse cx="927" cy="148" rx="290" ry="173" fill="url(#halo)"/><g stroke="#a4cfbb" opacity=".13" fill="none"><circle cx="929" cy="154" r="143"/><circle cx="929" cy="154" r="151"/><circle cx="929" cy="154" r="159"/></g>
-<ellipse cx="929" cy="272" rx="159" ry="20" fill="#061822" opacity=".62"/>
-<g transform="translate(925 157)"><path d="M0-117C-29-139-67-123-85-102C-120-96-143-64-139-38C-162-7-147 23-128 39C-126 70-103 96-71 96C-48 119-17 116 0 101C18 117 46 118 70 96C102 99 126 69 130 39C148 24 162-8 139-38C144-65 120-97 85-102C66-123 29-139 0-117Z" fill="#112b34" transform="translate(7 10)"/>
-<path d="M0-117C-29-139-67-123-85-102C-120-96-143-64-139-38C-162-7-147 23-128 39C-126 70-103 96-71 96C-48 119-17 116 0 101C18 117 46 118 70 96C102 99 126 69 130 39C148 24 162-8 139-38C144-65 120-97 85-102C66-123 29-139 0-117Z" fill="url(#brain)" stroke="#c8e6c9" stroke-opacity=".65" stroke-width="2"/>
-<g fill="none" stroke="url(#groove)" stroke-width="7" stroke-linecap="round"><path d="M0-109Q-11-80 0-55T0 1T0 49T0 93"/><path d="M-22-96Q-68-107-81-72Q-123-64-109-30Q-143-9-112 19Q-104 29-99 51"/><path d="M-25-69Q-73-82-65-39Q-102-22-71 14Q-103 52-62 65Q-47 78-23 72"/><path d="M-30-32Q-48-9-26 21T-37 48"/><path d="M23-96Q68-107 81-72Q123-64 109-30Q143-9 112 19Q104 29 99 51"/><path d="M25-69Q73-82 65-39Q102-22 71 14Q103 52 62 65Q47 78 23 72"/><path d="M30-32Q48-9 26 21T37 48"/></g>
-<g fill="none" stroke="#ecf7ce" opacity=".48" stroke-width="2" stroke-linecap="round"><path d="M9-113Q49-123 76-102M85-89Q122-80 126-47M136-22Q149 1 129 19M76 87Q101 74 111 54M11 93Q34 112 56 98M23-91Q68-102 75-70M33-66Q65-70 58-42M80-35Q91-22 84-11"/></g></g>
-<path d="M786 32 1059 292" stroke="#d8edba" stroke-opacity=".14" stroke-width="28"/><path d="M788 34 1061 294" stroke="#daefc6" stroke-opacity=".6" stroke-width="2"/>
-<g font-family="Arial,Helvetica,sans-serif"><text x="48" y="141" font-size="71" font-weight="900" letter-spacing="-3.5" fill="#f0f6f3">TumorClassifier</text><text x="50" y="208" font-size="64" font-weight="850" letter-spacing="-3" fill="#a3efc6">RAW <tspan fill="#d5dbcb" font-size="42">vs</tspan> DIP</text><text x="54" y="253" font-size="23" fill="#ccdcda">Exploring contrast in MRI research.</text></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">TumorClassifier — RAW vs DIP</title>
+  <desc id="d">A comparison slider divides an illustrative MRI into grayscale and contrast-enhanced halves.</desc>
+  <defs>
+    <g id="slice" stroke-width="6" stroke-linecap="round">
+      <path d="M-6-106Q-50-127-86-67Q-122 7-78 79Q-43 130-6 110Z"/>
+      <path fill="none" d="M-9-74Q-36-56-46-86M-76-77Q-71-42-53-45T-20-30M-97-18Q-74-30-57-9M-95 32Q-76 9-53 23M-70 87Q-68 46-37 52M-12 73Q-35 72-34 100M-9 34Q-31 19-38-11"/>
+    </g>
+  </defs>
+  <path fill="#151719" d="M0 0h1200v300H0z"/>
+  <path fill="#292c30" d="M924 0h276v300H924z"/>
+  <g font-family="Arial, sans-serif" font-weight="bold">
+    <text x="52" y="78" font-size="39" fill="#ebebeb">TumorClassifier</text>
+    <text x="47" y="181" font-size="100" fill="#fff">RAW<tspan x="320" font-size="56" fill="#adafb1"> vs </tspan><tspan x="405" fill="#ff9a51">DIP</tspan></text>
+    <text x="54" y="239" font-size="28" font-weight="normal" fill="#ddd">Two paths from MRI to linear SVM</text>
+  </g>
+  <g transform="translate(924 150)">
+    <ellipse rx="113" ry="132" fill="#090a0b" stroke="#b8bcbf" stroke-width="6"/>
+    <use xlink:href="#slice" fill="#85898b" stroke="#54585d"/>
+    <use xlink:href="#slice" transform="scale(-1 1)" fill="#e3e5e7" stroke="#24262a"/>
+    <path stroke="#ff9a51" stroke-width="4" d="M0-150V150"/>
+    <circle r="29" fill="#ff9a51"/>
+    <path d="M-6-9l-10 9 10 9M6-9l10 9-10 9" fill="none" stroke="#151719" stroke-width="5"/>
+  </g>
+</svg>

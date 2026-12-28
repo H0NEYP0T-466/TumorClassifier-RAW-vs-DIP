@@ -1,3 +1,5 @@
+![TumorClassifier-RAW-vs-DIP — comparing MRI preprocessing paths](docs/assets/banner.svg)
+
 # TumorClassifier-RAW-vs-DIP
 
 <p align="center">
